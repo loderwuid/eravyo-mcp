@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.eravyo/mcp",
+  "title": "Eravyo PV Check",
+  "description": "Read-only PV check: 1 call, no subscription, signed report with check ID.",
+  "version": "0.1.0",
+  "websiteUrl": "https://eravyo.example",
+  "repository": {
+    "url": "https://github.com/loderwuid/eravyo-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.eravyo.example/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token for the Eravyo MCP resource server",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "Bearer <token>"
+        }
+      ]
+    }
+  ]
+}
