@@ -1,0 +1,22 @@
+# Hosted remote MCP server. Smithery connects to the Streamable HTTP URL.
+# Repository: https://github.com/loderwuid/eravyo-mcp
+# Replace the placeholder host before publishing. Do not publish from this file alone.
+# Early access / in preparation: Partner API and MCP server are not publicly live yet.
+name: eravyo
+target: remote
+
+startCommand:
+  type: streamableHttp
+  url: https://mcp.eravyo.example/mcp
+  configSchema:
+    type: object
+    properties:
+      bearerToken:
+        type: string
+        title: Bearer token
+        description: Token issued for this Eravyo MCP server. Never paste manufacturer passwords.
+    required:
+      - bearerToken
+    additionalProperties: false
+  exampleConfig:
+    bearerToken: "<token>"
